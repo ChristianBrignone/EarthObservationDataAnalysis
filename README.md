@@ -1,5 +1,5 @@
 # Earth Observation Data Analysis - Project :earth_africa: :artificial_satellite:
-Homeworks for the course **Earth Observation Data Analysis**, 2020, Sapienza University of Rome
+> University project — Earth Observation Data Analysis course, MSc in Control Engineering, Sapienza University of Rome, 2020.
 
 This repository contains three pdf files, one for each project undertaken during the course Earth Observation Data Analysis (Control Engineering, DIAG, Sapienza University of Rome).
 
